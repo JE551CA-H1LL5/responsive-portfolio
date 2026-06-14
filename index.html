@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="logo">Jessica Hills<span>Dev</span></div>
+    <button class="menu-toggle" onclick="toggleMenu()">&#9776;</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#cards">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+ 
+  <section class="hero" id="hero">
+    <h1>Hi, I'm Jessica Hills 👋</h1>
+    <p>Web Developer · Problem Solver · Creative Thinker</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+  </section>
+
+  
+  <section class="about" id="about">
+    <div class="about-image">
+      <img src="profile.JPG" alt="Profile photo" />
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>I'm an Anatomy graduate with a passion for learning, personal growth, and exploring new opportunities. My academic journey taught me discipline, critical thinking, and a deeper appreciation for the complexity of life and the human body. Beyond my degree, I believe that growth doesn't stop at graduation—there is always something new to learn, a skill to develop, or a challenge to overcome.</p>
+
+<p>I'm naturally curious and enjoy expanding my knowledge in different areas. While my background is in Anatomy, I also have a growing interest in technology, particularly web development and cybersecurity. I enjoy the process of learning, building, and discovering how different fields can come together to create meaningful impact.</p>
+
+<p>I value genuine connections, meaningful conversations, and experiences that leave lasting memories. I'm someone who enjoys both deep discussions and lighthearted moments, and I believe that some of life's greatest lessons come through the people we meet and the experiences we share. Whether I'm working toward a goal, learning a new skill, or simply reflecting on life, I try to approach everything with an open mind and a willingness to grow.</p>
+<p>My faith is an important part of who I am and influences the way I navigate life. It reminds me to remain grateful, stay grounded, and trust the journey, even when the next step isn't completely clear.</p>
+
+<p>At my core, I'm a learner, a dreamer, and someone who believes in continuous growth. I'm excited about the opportunities ahead and committed to becoming the best version of myself while making a positive impact wherever I go.</p>
+      <p>
+        I'm currently studying and learning to strengthen my skills in HTML, CSS, and JavaScript.</p>
+      <a href="#" class="btn btn-outline">Download CV</a>
+    </div>
+  </section>
+  <section class="cards-section" id="cards">
+    <h2 class="section-title">My Work</h2>
+    <p class="section-subtitle">A few things I've built recently</p>
+
+    <div class="cards-container">
+
+      <div class="card">
+        <img src="project1.png" alt="Project 1" />
+        <div class="card-body">
+          <span class="tag">HTML · CSS</span>
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio site showcasing projects and skills with a clean, minimal design.</p>
+          <a href="#" class="btn btn-sm">View Project</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/400/220?random=2" alt="Project 2" />
+        <div class="card-body">
+          <span class="tag">JavaScript</span>
+          <h3>Weather App</h3>
+          <p>A real-time weather application that fetches data from a public API and displays forecasts.</p>
+          <a href="#" class="btn btn-sm">View Project</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/400/220?random=3" alt="Project 3" />
+        <div class="card-body">
+          <span class="tag">React</span>
+          <h3>Task Manager</h3>
+          <p>A to-do list app with categories, due dates, and local storage to persist your tasks.</p>
+          <a href="#" class="btn btn-sm">View Project</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/400/220?random=4" alt="Project 4" />
+        <div class="card-body">
+          <span class="tag">CSS · Flexbox</span>
+          <h3>Landing Page</h3>
+          <p>A fully responsive product landing page built with modern CSS techniques and animations.</p>
+          <a href="#" class="btn btn-sm">View Project</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/400/220?random=5" alt="Project 5" />
+        <div class="card-body">
+          <span class="tag">HTML · JS</span>
+          <h3>Quiz App</h3>
+          <p>An interactive multiple-choice quiz app with scoring, timer, and results summary.</p>
+          <a href="#" class="btn btn-sm">View Project</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/400/220?random=6" alt="Project 6" />
+        <div class="card-body">
+          <span class="tag">CSS Grid</span>
+          <h3>Photo Gallery</h3>
+          <p>A masonry-style responsive photo gallery with lightbox view and smooth transitions.</p>
+          <a href="#" class="btn btn-sm">View Project</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-subtitle">I'd love to hear from you. Fill out the form below!</p>
+
+    <form class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Jessica Hills" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="tamunoiboma2002@gmail.com" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="What's this about?" />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+      </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">Jessica Hills <span>Dev</span></div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#cards">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Jessica Hills. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('nav');
+      nav.classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>
